@@ -1,0 +1,11 @@
+Objects/
+Listings/
+*.axf
+*.hex
+*.bin
+*.crf
+*.d
+*.o
+*.bak
+*.uvgui.*
+*.uvopt*

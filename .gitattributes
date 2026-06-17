@@ -1,0 +1,9 @@
+# These are Keil project files - treat them as text but DO NOT convert line endings
+*.uvprojx		-text
+*.uvoptx		-text
+*.uvguix		-text
+
+# Your source files - keep them as text (auto-conversion is fine)
+*.s			text
+*.c			text
+*.h			text
